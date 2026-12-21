@@ -1,8 +1,9 @@
+
 {
   "name": "festival-pixel",
-  "version": "0.38.0",
+  "version": "0.45.0",
   "private": true,
-  "description": "Festival Pixel BETA 0.38",
+  "description": "Festival Pixel BETA 0.45",
   "scripts": {
     "build": "echo Web assets ready",
     "android:add": "npx cap add android",
